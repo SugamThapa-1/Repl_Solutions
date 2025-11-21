@@ -1,1 +1,538 @@
-﻿
+﻿<!-- Top Summary Cards -->
+<section>
+    <div class="summary-grid">
+        <div class="summary-card">
+            <h3>Total Devices</h3>
+            <span class="text-card-foreground font-bold summary-value">6</span>
+            <div class="summary-icon" id="logo-total-devices">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity">
+                    <path
+                        d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2">
+                    </path>
+                </svg>
+            </div>
+        </div>
+        <div class="summary-card">
+            <h3>Online</h3>
+            <span class="text-card-foreground font-bold summary-value">4</span>
+            <div class="summary-icon" id="logo-online">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-circle-check-big text-success">
+                    <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                    <path d="m9 11 3 3L22 4"></path>
+                </svg>
+            </div>
+        </div>
+        <div class="summary-card">
+            <h3>Offline</h3>
+            <span class="text-card-foreground font-bold summary-value">2</span>
+            <div class="summary-icon" id="logo-offline">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-circle-alert text-destructive">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" x2="12" y1="8" y2="12"></line>
+                    <line x1="12" x2="12.01" y1="16" y2="16"></line>
+                </svg>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Device Grid -->
+<section>
+    <div class="device-grid">
+        <!-- Repeat device-card as needed -->
+        <div class="device-card" data-device-id="dev-001" data-device-type="Gate" data-status="ONLINE"
+            data-heartbeat="less than a minute ago" data-firmware="v1.0.3" data-lastfw="2025-01-12" data-maxpunch="5"
+            data-sync="30 sec" data-sd="Enabled" data-statusss="ONLINE">
+            <div class="device-header">
+                <div class="device-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-door-open">
+                        <path d="M13 4h3a2 2 0 0 1 2 2v14"></path>
+                        <path d="M2 20h3"></path>
+                        <path d="M13 20h9"></path>
+                        <path d="M10 12v.01"></path>
+                        <path
+                            d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z">
+                        </path>
+                    </svg>
+                </div>
+                <h2>Main Gate Scanner</h2>
+                <span class="status online">ONLINE</span>
+            </div>
+            <p class="device-type text-sm text-muted-foreground">Gate</p>
+            <div class="info-row">
+                <span class="text-muted-foreground  ">Device ID:</span>
+                <span class="info- text-card-foreground">dev-001</span>
+            </div>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Last Heartbeat:</span>
+                <span class="info- text-card-foreground">less than a minute ago</span>
+            </div>
+        </div>
+
+        <div class="device-card" data-device-id="dev-002" data-device-type="Bus" data-status="ONLINE"
+            data-heartbeat="less than a minute ago" data-firmware="v1.0.0" data-lastfw="N/A" data-maxpunch="N/A"
+            data-sync="N/A" data-sd="Enabled" data-statusss="ONLINE">
+            <div class="device-header">
+                <div class="device-icon"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-bus h-6 w-6">
+                        <path d="M8 6v6"></path>
+                        <path d="M15 6v6"></path>
+                        <path d="M2 12h19.6"></path>
+                        <path
+                            d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3">
+                        </path>
+                        <circle cx="7" cy="18" r="2"></circle>
+                        <path d="M9 18h5"></path>
+                        <circle cx="16" cy="18" r="2"></circle>
+                    </svg> </div>
+                <h2>Bus #7 Attendance</h2> <span class="status online">ONLINE</span>
+            </div>
+            <p class="device-type text-sm text-muted-foreground">Bus</p>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Device ID:</span>
+                <span class="info- text-card-foreground">dev-002</span>
+            </div>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Last Heartbeat:</span>
+                <span class="info- text-card-foreground">less than a minute ago</span>
+            </div>
+        </div>
+
+        <div class="device-card" data-device-id="dev-003" data-device-type="School" data-status="OFFLINE"
+            data-heartbeat="15 minutes ago" data-firmware="v1.0.0" data-lastfw="N/A" data-maxpunch="N/A" data-sync="N/A"
+            data-sd="Enabled" data-statusss="● OFFLINE">
+            <div class="device-header">
+                <div class="device-icon"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-school h-6 w-6">
+                        <path d="M14 22v-4a2 2 0 1 0-4 0v4"></path>
+                        <path
+                            d="m18 10 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.382a1 1 0 0 1 .553-.894L6 10">
+                        </path>
+                        <path d="M18 5v17"></path>
+                        <path d="m4 6 7.106-3.553a2 2 0 0 1 1.788 0L20 6"></path>
+                        <path d="M6 5v17"></path>
+                        <circle cx="12" cy="9" r="2"></circle>
+                    </svg></div>
+                <h2>Classroom 12A Scanner</h2> <span class="status offline">● OFFLINE</span>
+            </div>
+            <p class="device-type text-sm text-muted-foreground">School</p>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Device ID:</span>
+                <span class="info- text-card-foreground">dev-003</span>
+            </div>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Last Heartbeat:</span>
+                <span class="info- text-card-foreground">15 minutes ago</span>
+            </div>
+        </div>
+
+        <div class="device-card" data-device-id="dev-004" data-device-type="Gate" data-status="ONLINE"
+            data-heartbeat="less than a minute ago" data-firmware="v1.0.0" data-lastfw="N/A" data-maxpunch="N/A"
+            data-sync="N/A" data-sd="Enabled" data-statusss="ONLINE">
+            <div class="device-header">
+                <div class="device-icon"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-door-open h-6 w-6">
+                        <path d="M13 4h3a2 2 0 0 1 2 2v14"></path>
+                        <path d="M2 20h3"></path>
+                        <path d="M13 20h9"></path>
+                        <path d="M10 12v.01"></path>
+                        <path
+                            d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z">
+                        </path>
+                    </svg> </div>
+                <h2>Side Gate Scanner</h2> <span class="status online">ONLINE</span>
+            </div>
+            <p class="device-type text-sm text-muted-foreground">Gate</p>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Device ID:</span>
+                <span class="info- text-card-foreground">dev-004</span>
+            </div>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Last Heartbeat:</span>
+                <span class="info- text-card-foreground">less than a minute ago</span>
+            </div>
+        </div>
+
+        <div class="device-card" data-device-id="dev-005" data-device-type="Bus" data-status="OFFLINE"
+            data-heartbeat="20 minutes ago" data-firmware="v1.0.0" data-lastfw="N/A" data-maxpunch="N/A" data-sync="N/A"
+            data-sd="Enabled" data-statusss="● OFFLINE">
+            <div class="device-header">
+                <div class="device-icon"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-bus h-6 w-6">
+                        <path d="M8 6v6"></path>
+                        <path d="M15 6v6"></path>
+                        <path d="M2 12h19.6"></path>
+                        <path
+                            d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3">
+                        </path>
+                        <circle cx="7" cy="18" r="2"></circle>
+                        <path d="M9 18h5"></path>
+                        <circle cx="16" cy="18" r="2"></circle>
+                    </svg> </div>
+                <h2>Bus #12 Attendance</h2> <span class="status offline">● OFFLINE</span>
+            </div>
+            <p class="device-type text-sm text-muted-foreground">Bus</p>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Device ID:</span>
+                <span class="info- text-card-foreground">dev-005</span>
+            </div>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Last Heartbeat:</span>
+                <span class="info- text-card-foreground">20 minutes ago</span>
+            </div>
+        </div>
+
+        <div class="device-card" data-device-id="dev-006" data-device-type="School" data-status="ONLINE"
+            data-heartbeat="less than a minute ago" data-firmware="v1.0.0" data-lastfw="N/A" data-maxpunch="N/A"
+            data-sync="N/A" data-sd="Enabled" data-statusss="ONLINE">
+            <div class="device-header">
+                <div class="device-icon"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-school h-6 w-6">
+                        <path d="M14 22v-4a2 2 0 1 0-4 0v4"></path>
+                        <path
+                            d="m18 10 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.382a1 1 0 0 1 .553-.894L6 10">
+                        </path>
+                        <path d="M18 5v17"></path>
+                        <path d="m4 6 7.106-3.553a2 2 0 0 1 1.788 0L20 6"></path>
+                        <path d="M6 5v17"></path>
+                        <circle cx="12" cy="9" r="2"></circle>
+                    </svg> </div>
+                <h2>Classroom 8B Scanner</h2> <span class="status online">ONLINE</span>
+            </div>
+            <p class="device-type text-sm text-muted-foreground">School</p>
+            <div class="info-row">
+                <span class="text-muted-foreground ">Device ID:</span>
+                <span class="info- text-card-foreground">dev-006</span>
+            </div>
+            <div class="info-row">
+                <span class="text-muted-foreground">Last Heartbeat:</span>
+                <span class="info- text-card-foreground">less than a minute ago</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<aside>
+    <div id="device-popup" class="popup-overlay">
+        <div class="popup-panel">
+            <div class="popup-header">
+                <h2 id="popup-title">Device Details</h2>
+                <div class="popup-subheader">
+                    <span class="status" id="statusss"></span>
+                    <span class="popup-close">&times;</span>
+                </div>
+            </div>
+            <div class="popup-actions">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="info">Information</button>
+                    <button class="tab-btn" data-tab="config">Configuration</button>
+                    <button class="tab-btn" data-tab="firmware">Firmware</button>
+                    <button class="tab-btn" data-tab="logs">Logs</button>
+                </div>
+            </div>
+            <div class="popup-body">
+                <!-- INFORMATION TAB -->
+                <div class="tab-content" data-tab="info">
+                    <div class="info-grid">
+                        <div>
+                            <label class="text-sm text-muted-foreground">Device ID</label>
+                            <p id="popup-device-id" class=" text-card-foreground"></p>
+                        </div>
+                        <div>
+                            <label class="text-sm text-muted-foreground">Device Type</label>
+                            <p id="popup-device-type" class=" font-medium text-card-foreground"></p>
+                        </div>
+                        <div>
+                            <label class="text-sm text-muted-foreground">Status</label>
+                            <p id="popup-status" class=" text-card-foreground font-medium capitalize"></p>
+                        </div>
+                        <div>
+                            <label class="text-sm text-muted-foreground">Last Heartbeat</label>
+                            <p id="popup-heartbeat" class=" text-card-foreground"></p>
+                        </div>
+                        <div>
+                            <label class="text-sm text-muted-foreground">Firmware Version</label>
+                            <p id="popup-firmware" class=" text-card-foreground"></p>
+                        </div>
+                        <div>
+                            <label class="text-sm text-muted-foreground">Last Firmware Update</label>
+                            <p id="popup-lastfw" class=" text-card-foreground"></p>
+                        </div>
+                    </div>
+                    <hr />
+                    <h3 class="section-title text-card-foreground font-semibold text-lg mb-4">Current
+                        Configuration
+                    </h3>
+                    <div class="config-box">
+                        <div class="config-row">
+                            <span>Max Punch Count:</span>
+                            <span id="popup-maxpunch"></span>
+                        </div>
+                        <div class="config-row">
+                            <span>Sync Interval:</span>
+                            <span id="popup-sync"></span>
+                        </div>
+                        <div class="config-row">
+                            <span>SD Card Enabled:</span>
+                            <span id="popup-sd"></span>
+                        </div>
+                    </div>
+                </div>
+                <!-- CONFIGURATION TAB -->
+                <div class="tab-content" data-tab="config" style="display:none;">
+                    <form id="device-config-form" class="config-form">
+
+                        <label class="config-label">Max Punch Count</label>
+                        <input type="number" id="cfg-maxpunch" class="config-input border" min="1" value="50">
+                        <label class="config-label">Max Sync Interval (seconds)</label>
+                        <input type="number" id="cfg-sync" class="config-input border" min="10" value="120">
+                        <div class="sd_card border">
+                            <div>
+                                <label class="config-label">Enable SD Card</label>
+                                <p>Store attendance data on SD card</p>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox" id="cfg-sd" checked>
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <div class="config-buttons">
+                            <button type="button" class="btn-cancel border">Cancel</button>
+                            <button type="submit" class="btn-save">Save Changes</button>
+                        </div>
+                    </form>
+                </div>
+                <!-- FUTURE TABS (firmware, logs) -->
+                <div class="tab-content" data-tab="firmware" style="display:none;">
+                    <div class="fw-container">
+                        <!-- Current Firmware Version -->
+                        <div class="fw-version-card">
+                            <div class="flex">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-file-code h-5 w-5 text-primary mt-0.5">
+                                    <path d="M10 12.5 8 15l2 2.5"></path>
+                                    <path d="m14 12.5 2 2.5-2 2.5"></path>
+                                    <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z">
+                                    </path>
+                                </svg>
+                                <div>
+                                    <h3> Current Firmware Version</h3>
+                                    <p class="fw-version">v2.3.1</p>
+                                </div>
+                            </div>
+                            <span class="fw-last-update">Last updated: Nov 12, 2025, 9:26:17 PM</span>
+                        </div>
+                        <!-- Upload Box -->
+                        <div class="fw-upload-box">
+                            <div class="fw-upload-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-upload h-8 w-8 text-primary">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" x2="12" y1="3" y2="15"></line>
+                                </svg>
+                            </div>
+                            <h3>Upload Firmware Update</h3>
+                            <p>Select a firmware file (.bin, .hex, .fw, .zip)</p>
+
+                            <label class="fw-choose-btn">
+                                Choose Firmware File
+                                <input type="file" id="fw-file-input" accept=".bin,.hex,.fw,.zip" hidden>
+                            </label>
+                        </div>
+                        <!-- Warning Box -->
+                        <div class="fw-warning">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="lucide lucide-circle-alert h-5 w-5 text-warning mt-0.5 flex-shrink-0">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="12" x2="12" y1="8" y2="12"></line>
+                                <line x1="12" x2="12.01" y1="16" y2="16"></line>
+                            </svg>
+                            <strong>Important:</strong>
+                            <ul>
+                                <li>Device will reboot after firmware installation</li>
+                                <li>Do not power off the device during update</li>
+                                <li>Update may take 5–10 minutes to complete</li>
+                                <li>Device will be offline during the update process</li>
+                            </ul>
+                        </div>
+                        <!-- Upload Button -->
+                        <button class="fw-upload-btn">Upload Firmware</button>
+                    </div>
+                </div>
+                <div class="tab-content" data-tab="logs" style="display:none;">
+                    <div class="logs-container">
+                        <!-- Search + Filter -->
+                        <div class="top-bar">
+                            <input type="text" placeholder="Search logs..." class="search-box" />
+                            <select class="filter-box">
+                                <option>All Types</option>
+                                <option>INFO</option>
+                                <option>ERROR</option>
+                                <option>WARNING</option>
+                            </select>
+                        </div>
+                        <!-- Log Item 1 -->
+                        <div class="log-card">
+                            <div class="log-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-info h-4 w-4">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M12 16v-4"></path>
+                                    <path d="M12 8h.01"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="log-header">
+                                    <span class="log-type">INFO</span>
+                                    <span class="log-time">Nov 19, 2025, 7:56:27 PM</span>
+                                </div>
+                                <div class="log-message">Morning route started</div>
+                            </div>
+                        </div>
+                        <!-- Log Item 2 -->
+                        <div class="log-card">
+                            <div class="log-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-info h-4 w-4">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M12 16v-4"></path>
+                                    <path d="M12 8h.01"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="log-header">
+                                    <span class="log-type">INFO</span>
+                                    <span class="log-time">Nov 19, 2025, 8:56:27 PM</span>
+                                </div>
+                                <div class="log-message">Synced 32 attendance records</div>
+                            </div>
+                        </div>
+                        <!-- Warning -->
+                        <div class="warning-box">
+                            <div class="warning-header">
+                                <span class="warning-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-triangle-alert h-4 w-4">
+                                        <path
+                                            d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3">
+                                        </path>
+                                        <path d="M12 9v4"></path>
+                                        <path d="M12 17h.01"></path>
+                                    </svg>
+                                </span>
+                                <span class="warning-label">WARNING</span>
+                                <span class="warning-time">Nov 19, 2025, 9:11:17 PM</span>
+                            </div>
+                            <div class="warning-message">
+                                Low battery detected - 15% remaining
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</aside>
+
+@section Scripts {
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const tabButtons = document.querySelectorAll(".tab-btn");
+            const tabContents = document.querySelectorAll(".tab-content");
+            const popupClose = document.querySelector(".popup-close");
+            const popup = document.getElementById("device-popup");
+
+            // Get references to popup elements
+            const popupTitle = document.getElementById("popup-title");
+            const popupDeviceId = document.getElementById("popup-device-id");
+            const popupDeviceType = document.getElementById("popup-device-type");
+            const popupStatus = document.getElementById("popup-status");
+            const popupHeartbeat = document.getElementById("popup-heartbeat");
+            const popupFirmware = document.getElementById("popup-firmware");
+            const popupLastFw = document.getElementById("popup-lastfw");
+            const popupMaxPunch = document.getElementById("popup-maxpunch");
+            const popupSync = document.getElementById("popup-sync");
+            const popupSd = document.getElementById("popup-sd");
+            const popupStatusss = document.getElementById("statusss");
+
+            tabButtons.forEach(button => {
+                button.addEventListener("click", function () {
+                    const tab = this.dataset.tab;
+
+                    // Hide all tab contents
+                    tabContents.forEach(content => {
+                        content.style.display = content.dataset.tab === tab ? "block" : "none";
+                    });
+
+                    // Remove active class from all buttons
+                    tabButtons.forEach(btn => btn.classList.remove("active"));
+                    this.classList.add("active");
+                });
+            });
+
+            popupClose.addEventListener("click", function () {
+                popup.style.display = "none";
+            });
+
+            const cards = document.querySelectorAll(".device-card");
+
+            cards.forEach(card => {
+                card.addEventListener("click", function () {
+
+
+                    // Assign s to popup fields from the card's dataset
+                    popupTitle.innerText = card.querySelector("h2").innerText || "No Title";
+                    popupDeviceId.innerText = card.dataset.deviceId || "N/A";
+                    popupDeviceType.innerText = card.dataset.deviceType || "Unknown";
+                    popupStatus.innerText = card.dataset.status || "Unknown";
+                    popupHeartbeat.innerText = card.dataset.heartbeat || "N/A";
+                    popupFirmware.innerText = card.dataset.firmware || "N/A";
+                    popupLastFw.innerText = card.dataset.lastfw || "N/A";
+
+                    popupMaxPunch.innerText = card.dataset.maxpunch || "N/A";
+                    popupSync.innerText = card.dataset.sync || "N/A";
+                    popupSd.innerText = card.dataset.sd || "N/A";
+                    popupStatusss.innerText = card.dataset.statusss || "N/A";
+
+                    popupStatusss.classList.remove("online", "offline");
+
+                    if (card.dataset.status === "ONLINE") {
+                        popupStatusss.classList.add("online");
+                    }
+                    else if (card.dataset.status === "OFFLINE") {
+                        popupStatusss.classList.add("offline");
+                    }
+
+                    if (popup) {
+                        popup.style.display = "flex";
+                    }
+                    popup.addEventListener("click", function (event) {
+                        if (event.target === popup) {
+                            popup.style.display = "none";
+                        }
+                    });
+                });
+            });
+        })
+</script>
+}

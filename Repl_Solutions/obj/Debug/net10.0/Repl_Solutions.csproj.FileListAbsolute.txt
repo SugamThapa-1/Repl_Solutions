@@ -94,4 +94,5 @@ D:\OneDrive\Desktop\Repl_Solutions\Repl_Solutions\obj\Debug\net10.0\refint\Repl_
 D:\OneDrive\Desktop\Repl_Solutions\Repl_Solutions\obj\Debug\net10.0\Repl_Solutions.pdb
 D:\OneDrive\Desktop\Repl_Solutions\Repl_Solutions\obj\Debug\net10.0\Repl_Solutions.genruntimeconfig.cache
 D:\OneDrive\Desktop\Repl_Solutions\Repl_Solutions\obj\Debug\net10.0\ref\Repl_Solutions.dll
-D:\OneDrive\Desktop\Repl_Solutions\Repl_Solutions\obj\Debug\net10.0\compressed\27zpcaxpre-{0}-t0vbkr1x6f-t0vbkr1x6f.gz
+D:\OneDrive\Desktop\Repl_Solutions\Repl_Solutions\obj\Debug\net10.0\Repl_Solutions.sourcelink.json
+D:\OneDrive\Desktop\Repl_Solutions\Repl_Solutions\obj\Debug\net10.0\compressed\27zpcaxpre-{0}-r7hhi6nmed-r7hhi6nmed.gz
